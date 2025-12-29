@@ -1,0 +1,362 @@
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:14: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 34
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:47: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.17.0 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.12.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:48: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation("androidx.appcompat:appcompat:1.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:49: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.11.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:50: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:51: Warning: A newer version of androidx.recyclerview:recyclerview than 1.3.2 is available: 1.4.0 [GradleDependency]
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:54: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.6 is available: 2.9.6 [GradleDependency]
+    implementation("androidx.navigation:navigation-fragment-ktx:2.7.6")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:55: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.6 is available: 2.9.6 [GradleDependency]
+    implementation("androidx.navigation:navigation-ui-ktx:2.7.6")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:58: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:59: Warning: A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:60: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:63: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation("androidx.room:room-runtime:2.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:64: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation("androidx.room:room-ktx:2.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:65: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
+    ksp("androidx.room:room-compiler:2.6.1")
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:78: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-core than 1.7.3 is available: 1.9.0 [GradleDependency]
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:81: Warning: A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0 [GradleDependency]
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:85: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build.gradle.kts:86: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\item_source.xml:13: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+    <LinearLayout
+     ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\fragment_home.xml:8: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.RSSReader) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\fragment_saved.xml:8: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.RSSReader) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\fragment_source.xml:8: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.RSSReader) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:6: Warning: The resource R.color.primary_light appears to be unused [UnusedResources]
+    <color name="primary_light">#42A5F5</color>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:22: Warning: The resource R.color.text_on_primary appears to be unused [UnusedResources]
+    <color name="text_on_primary">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:26: Warning: The resource R.color.success appears to be unused [UnusedResources]
+    <color name="success">#388E3C</color>
+           ~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:27: Warning: The resource R.color.warning appears to be unused [UnusedResources]
+    <color name="warning">#FFA000</color>
+           ~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:31: Warning: The resource R.color.black appears to be unused [UnusedResources]
+    <color name="black">#000000</color>
+           ~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:32: Warning: The resource R.color.divider appears to be unused [UnusedResources]
+    <color name="divider">#E0E0E0</color>
+           ~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:33: Warning: The resource R.color.ripple appears to be unused [UnusedResources]
+    <color name="ripple">#1F000000</color>
+           ~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:36: Warning: The resource R.color.category_education appears to be unused [UnusedResources]
+    <color name="category_education">#4CAF50</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:37: Warning: The resource R.color.category_entertainment appears to be unused [UnusedResources]
+    <color name="category_entertainment">#E91E63</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:38: Warning: The resource R.color.category_health appears to be unused [UnusedResources]
+    <color name="category_health">#FF5722</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:39: Warning: The resource R.color.category_travel appears to be unused [UnusedResources]
+    <color name="category_travel">#2196F3</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:40: Warning: The resource R.color.category_sports appears to be unused [UnusedResources]
+    <color name="category_sports">#795548</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:41: Warning: The resource R.color.category_tech appears to be unused [UnusedResources]
+    <color name="category_tech">#9C27B0</color>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\colors.xml:42: Warning: The resource R.color.category_default appears to be unused [UnusedResources]
+    <color name="category_default">#607D8B</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:3: Warning: The resource R.dimen.margin_small appears to be unused [UnusedResources]
+    <dimen name="margin_small">8dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:4: Warning: The resource R.dimen.margin_medium appears to be unused [UnusedResources]
+    <dimen name="margin_medium">16dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:5: Warning: The resource R.dimen.margin_large appears to be unused [UnusedResources]
+    <dimen name="margin_large">24dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:7: Warning: The resource R.dimen.padding_small appears to be unused [UnusedResources]
+    <dimen name="padding_small">8dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:8: Warning: The resource R.dimen.padding_medium appears to be unused [UnusedResources]
+    <dimen name="padding_medium">16dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:9: Warning: The resource R.dimen.padding_large appears to be unused [UnusedResources]
+    <dimen name="padding_large">24dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:11: Warning: The resource R.dimen.card_corner_radius appears to be unused [UnusedResources]
+    <dimen name="card_corner_radius">12dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:12: Warning: The resource R.dimen.card_elevation appears to be unused [UnusedResources]
+    <dimen name="card_elevation">2dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:14: Warning: The resource R.dimen.text_size_small appears to be unused [UnusedResources]
+    <dimen name="text_size_small">12sp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:15: Warning: The resource R.dimen.text_size_medium appears to be unused [UnusedResources]
+    <dimen name="text_size_medium">14sp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:16: Warning: The resource R.dimen.text_size_large appears to be unused [UnusedResources]
+    <dimen name="text_size_large">16sp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:17: Warning: The resource R.dimen.text_size_title appears to be unused [UnusedResources]
+    <dimen name="text_size_title">18sp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:18: Warning: The resource R.dimen.text_size_headline appears to be unused [UnusedResources]
+    <dimen name="text_size_headline">22sp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:20: Warning: The resource R.dimen.thumbnail_width appears to be unused [UnusedResources]
+    <dimen name="thumbnail_width">100dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:21: Warning: The resource R.dimen.thumbnail_height appears to be unused [UnusedResources]
+    <dimen name="thumbnail_height">80dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\dimens.xml:23: Warning: The resource R.dimen.fab_margin appears to be unused [UnusedResources]
+    <dimen name="fab_margin">16dp</dimen>
+           ~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:15: Warning: The resource R.string.refresh appears to be unused [UnusedResources]
+    <string name="refresh">Làm mới</string>
+            ~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:16: Warning: The resource R.string.search appears to be unused [UnusedResources]
+    <string name="search">Tìm kiếm</string>
+            ~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:17: Warning: The resource R.string.settings appears to be unused [UnusedResources]
+    <string name="settings">Cài đặt</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:18: Warning: The resource R.string.loading appears to be unused [UnusedResources]
+    <string name="loading">Đang tải...</string>
+            ~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:19: Warning: The resource R.string.error appears to be unused [UnusedResources]
+    <string name="error">Lỗi</string>
+            ~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:20: Warning: The resource R.string.retry appears to be unused [UnusedResources]
+    <string name="retry">Thử lại</string>
+            ~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:26: Warning: The resource R.string.pull_to_refresh appears to be unused [UnusedResources]
+    <string name="pull_to_refresh">Kéo xuống để làm mới</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:27: Warning: The resource R.string.all_categories appears to be unused [UnusedResources]
+    <string name="all_categories">Tất cả</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:40: Warning: The resource R.string.source_added appears to be unused [UnusedResources]
+    <string name="source_added">Đã thêm nguồn thành công</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:41: Warning: The resource R.string.source_deleted appears to be unused [UnusedResources]
+    <string name="source_deleted">Đã xóa nguồn</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:45: Warning: The resource R.string.saved_article appears to be unused [UnusedResources]
+    <string name="saved_article">Đã lưu bài viết</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:46: Warning: The resource R.string.unsaved_article appears to be unused [UnusedResources]
+    <string name="unsaved_article">Đã bỏ lưu bài viết</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:47: Warning: The resource R.string.share_article appears to be unused [UnusedResources]
+    <string name="share_article">Chia sẻ bài viết</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:50: Warning: The resource R.string.category_home appears to be unused [UnusedResources]
+    <string name="category_home">Trang chủ</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:51: Warning: The resource R.string.category_education appears to be unused [UnusedResources]
+    <string name="category_education">Giáo dục</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:52: Warning: The resource R.string.category_entertainment appears to be unused [UnusedResources]
+    <string name="category_entertainment">Giải trí</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:53: Warning: The resource R.string.category_health appears to be unused [UnusedResources]
+    <string name="category_health">Sức khỏe</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:54: Warning: The resource R.string.category_travel appears to be unused [UnusedResources]
+    <string name="category_travel">Du lịch</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:55: Warning: The resource R.string.category_sports appears to be unused [UnusedResources]
+    <string name="category_sports">Thể thao</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:56: Warning: The resource R.string.category_tech appears to be unused [UnusedResources]
+    <string name="category_tech">Công nghệ</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:59: Warning: The resource R.string.error_network appears to be unused [UnusedResources]
+    <string name="error_network">Không có kết nối mạng</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:60: Warning: The resource R.string.error_loading appears to be unused [UnusedResources]
+    <string name="error_loading">Lỗi khi tải dữ liệu</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:61: Warning: The resource R.string.error_invalid_url appears to be unused [UnusedResources]
+    <string name="error_invalid_url">URL không hợp lệ</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\values\strings.xml:18: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="loading">Đang tải...</string>
+                           ~~~~~~~~~~~
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\item_article.xml:45: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                android:textSize="10sp"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SmallSp":
+   Avoid using sizes smaller than 11sp.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res\layout\activity_add_source.xml:75: Warning: Missing accessibility label: provide either a view with an android:labelFor that references this view or provide an android:hint [LabelFor]
+            <AutoCompleteTextView
+             ~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "LabelFor":
+   Editable text fields should provide an android:hint or, provided your
+   minSdkVersion is at least 17, they may be referenced by a view with a
+   android:labelFor attribute.
+
+   When using android:labelFor, be sure to provide an android:text or an
+   android:contentDescription.
+
+   If your view is labeled but by a label in a different layout which includes
+   this one, just suppress this warning from lint.
+
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\java\com\example\rssreader\utils\DateUtils.kt:12: Warning: Assigning Locale.getDefault() to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running [ConstantLocale]
+    private val dateFormat = SimpleDateFormat("dd/MM/yyyy", Locale.getDefault())
+                                                            ~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\java\com\example\rssreader\utils\DateUtils.kt:13: Warning: Assigning Locale.getDefault() to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running [ConstantLocale]
+    private val dateTimeFormat = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault())
+                                                                      ~~~~~~~~~~~~~~~~~~~
+C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\java\com\example\rssreader\utils\DateUtils.kt:14: Warning: Assigning Locale.getDefault() to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running [ConstantLocale]
+    private val timeFormat = SimpleDateFormat("HH:mm", Locale.getDefault())
+                                                       ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ConstantLocale":
+   Assigning Locale.getDefault() to a constant is suspicious, because the
+   locale can change while the app is running.
+
+0 errors, 83 warnings

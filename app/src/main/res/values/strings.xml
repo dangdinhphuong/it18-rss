@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đọc Báo RSS</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_saved">Đã lưu</string>
+    <string name="nav_sources">Nguồn tin</string>
+    
+    <!-- Common -->
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="share">Chia sẻ</string>
+    <string name="refresh">Làm mới</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="settings">Cài đặt</string>
+    <string name="loading">Đang tải...</string>
+    <string name="error">Lỗi</string>
+    <string name="retry">Thử lại</string>
+    <string name="open_browser">Mở trình duyệt</string>
+    
+    <!-- Home -->
+    <string name="no_news">Không có tin tức nào</string>
+    <string name="no_articles">Chưa có tin tức nào</string>
+    <string name="pull_to_refresh">Kéo xuống để làm mới</string>
+    <string name="all_categories">Tất cả</string>
+    
+    <!-- Saved -->
+    <string name="no_saved_articles">Chưa có bài viết nào được lưu</string>
+    <string name="save_articles_hint">Nhấn vào icon bookmark để lưu bài viết yêu thích</string>
+    
+    <!-- Sources -->
+    <string name="no_sources">Chưa có nguồn tin nào</string>
+    <string name="add_source">Thêm nguồn</string>
+    <string name="source_name">Tên nguồn</string>
+    <string name="source_url">URL RSS</string>
+    <string name="category">Chuyên mục</string>
+    <string name="rss_url_hint">Nhập URL của RSS feed. Ví dụ: https://vnexpress.net/rss/tin-moi-nhat.rss</string>
+    <string name="source_added">Đã thêm nguồn thành công</string>
+    <string name="source_deleted">Đã xóa nguồn</string>
+    
+    <!-- Detail -->
+    <string name="article_image">Hình ảnh bài viết</string>
+    <string name="saved_article">Đã lưu bài viết</string>
+    <string name="unsaved_article">Đã bỏ lưu bài viết</string>
+    <string name="share_article">Chia sẻ bài viết</string>
+    
+    <!-- Categories -->
+    <string name="category_home">Trang chủ</string>
+    <string name="category_education">Giáo dục</string>
+    <string name="category_entertainment">Giải trí</string>
+    <string name="category_health">Sức khỏe</string>
+    <string name="category_travel">Du lịch</string>
+    <string name="category_sports">Thể thao</string>
+    <string name="category_tech">Công nghệ</string>
+    
+    <!-- Errors -->
+    <string name="error_network">Không có kết nối mạng</string>
+    <string name="error_loading">Lỗi khi tải dữ liệu</string>
+    <string name="error_invalid_url">URL không hợp lệ</string>
+</resources>

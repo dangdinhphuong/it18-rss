@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\fragment_saved.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_saved.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\item_category.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\activity_add_source.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_add_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\activity_detail.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\fragment_source.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\item_source.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "com.example.rssreader.app-mergeDebugResources-54:/layout/activity_detail.xml",
+        "source": "com.example.rssreader.app-main-57:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\item_article.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_article.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-mergeDebugResources-54:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_main.xml"
+    }
+]

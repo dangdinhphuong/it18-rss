@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_activity_detail.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_bg_category_chip.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\bg_category_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_fragment_saved.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_saved.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_bookmark_outline.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_bookmark_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_bookmark_filled.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_bookmark_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_activity_add_source.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_add_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_item_article.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_article.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\menu_menu_detail.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\menu\\menu_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\color_selector_category_text.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\color\\selector_category_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_placeholder_image.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\placeholder_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_fragment_source.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\fragment_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_item_source.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_open_browser.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_open_browser.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_bg_category_item.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\bg_category_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_rss.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_rss.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-merged_res-55:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\MHC\\.gradle\\daemon\\8.5\\com.example.rssreader.app-main-57:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.rssreader.app-merged_res-55:/layout_activity_detail.xml.flat",
+        "source": "com.example.rssreader.app-main-57:/layout/activity_detail.xml"
+    }
+]

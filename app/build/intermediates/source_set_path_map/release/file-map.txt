@@ -1,0 +1,58 @@
+com.example.rssreader.app-drawerlayout-1.1.1-0 C:\Users\MHC\.gradle\caches\transforms-3\03565a2fc0c6fdb7cd7f5dc176ac1d62\transformed\drawerlayout-1.1.1\res
+com.example.rssreader.app-core-1.12.0-1 C:\Users\MHC\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\res
+com.example.rssreader.app-emoji2-views-helper-1.2.0-2 C:\Users\MHC\.gradle\caches\transforms-3\0705d8e39d492135603952eda6d4f55d\transformed\emoji2-views-helper-1.2.0\res
+com.example.rssreader.app-glide-4.16.0-3 C:\Users\MHC\.gradle\caches\transforms-3\1173a9856cbf1f1ce0366b71085f59db\transformed\glide-4.16.0\res
+com.example.rssreader.app-navigation-ui-ktx-2.7.6-4 C:\Users\MHC\.gradle\caches\transforms-3\1d6cdca3f102dd359b54aa0447980f48\transformed\navigation-ui-ktx-2.7.6\res
+com.example.rssreader.app-core-runtime-2.2.0-5 C:\Users\MHC\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\res
+com.example.rssreader.app-lifecycle-viewmodel-2.7.0-6 C:\Users\MHC\.gradle\caches\transforms-3\27fffcffbc8070378c9ce31fe8f59dec\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.rssreader.app-coordinatorlayout-1.1.0-7 C:\Users\MHC\.gradle\caches\transforms-3\2a59d275ade8115707c51800d3b23d3d\transformed\coordinatorlayout-1.1.0\res
+com.example.rssreader.app-swiperefreshlayout-1.1.0-8 C:\Users\MHC\.gradle\caches\transforms-3\2ce803b3918a0dac9b09a24aa4153640\transformed\swiperefreshlayout-1.1.0\res
+com.example.rssreader.app-savedstate-1.2.1-9 C:\Users\MHC\.gradle\caches\transforms-3\309c05ea582d94d01c6ee988cfa77b91\transformed\savedstate-1.2.1\res
+com.example.rssreader.app-transition-1.4.1-10 C:\Users\MHC\.gradle\caches\transforms-3\32de66921ec4960ec68de9bf512fce67\transformed\transition-1.4.1\res
+com.example.rssreader.app-fragment-ktx-1.6.2-11 C:\Users\MHC\.gradle\caches\transforms-3\330db191816c4b0bd777d3c9f4c6dbb8\transformed\fragment-ktx-1.6.2\res
+com.example.rssreader.app-customview-poolingcontainer-1.0.0-12 C:\Users\MHC\.gradle\caches\transforms-3\33d77efa15d2e2613ac115a20b5c6307\transformed\customview-poolingcontainer-1.0.0\res
+com.example.rssreader.app-navigation-common-ktx-2.7.6-13 C:\Users\MHC\.gradle\caches\transforms-3\3412b54192bdd6ac91805dd4e97be292\transformed\navigation-common-ktx-2.7.6\res
+com.example.rssreader.app-appcompat-resources-1.6.1-14 C:\Users\MHC\.gradle\caches\transforms-3\3bd65c883a3780210bdf89bcd9caf597\transformed\appcompat-resources-1.6.1\res
+com.example.rssreader.app-lifecycle-livedata-core-2.7.0-15 C:\Users\MHC\.gradle\caches\transforms-3\3dfeffd36e8b2cb5f39020000d0e42ba\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.rssreader.app-lifecycle-runtime-ktx-2.7.0-16 C:\Users\MHC\.gradle\caches\transforms-3\4aae9911e679b41eaa6b5a36e359b947\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.example.rssreader.app-annotation-experimental-1.3.0-17 C:\Users\MHC\.gradle\caches\transforms-3\4bb8ee7f70c022af2367fb6ac38ea29c\transformed\annotation-experimental-1.3.0\res
+com.example.rssreader.app-navigation-ui-2.7.6-18 C:\Users\MHC\.gradle\caches\transforms-3\4d2fd6a30ca67bc504d69caa330cda80\transformed\navigation-ui-2.7.6\res
+com.example.rssreader.app-lifecycle-viewmodel-savedstate-2.7.0-19 C:\Users\MHC\.gradle\caches\transforms-3\5534b4ac55b208a1b05072588e5f5672\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.rssreader.app-lifecycle-runtime-2.7.0-20 C:\Users\MHC\.gradle\caches\transforms-3\56a17571f823274c2af15e7dde5c3b9a\transformed\lifecycle-runtime-2.7.0\res
+com.example.rssreader.app-constraintlayout-2.1.4-21 C:\Users\MHC\.gradle\caches\transforms-3\57b4b9083cd9037ee5d1cd7ce1f14350\transformed\constraintlayout-2.1.4\res
+com.example.rssreader.app-appcompat-1.6.1-22 C:\Users\MHC\.gradle\caches\transforms-3\5c5f7c6de7640bef4d5fdbb070566b52\transformed\appcompat-1.6.1\res
+com.example.rssreader.app-slidingpanelayout-1.2.0-23 C:\Users\MHC\.gradle\caches\transforms-3\61e841b3b0327f553108e38a1b6a2f2e\transformed\slidingpanelayout-1.2.0\res
+com.example.rssreader.app-sqlite-framework-2.4.0-24 C:\Users\MHC\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\res
+com.example.rssreader.app-navigation-runtime-2.7.6-25 C:\Users\MHC\.gradle\caches\transforms-3\666b1c44f39e17184e7c2ad61bacd14f\transformed\navigation-runtime-2.7.6\res
+com.example.rssreader.app-sqlite-2.4.0-26 C:\Users\MHC\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\res
+com.example.rssreader.app-room-ktx-2.6.1-27 C:\Users\MHC\.gradle\caches\transforms-3\6b881cca6159bc416e48bf3e46349dc1\transformed\room-ktx-2.6.1\res
+com.example.rssreader.app-fragment-1.6.2-28 C:\Users\MHC\.gradle\caches\transforms-3\6de0cef2b87a23c35cbe7687ae5d98c9\transformed\fragment-1.6.2\res
+com.example.rssreader.app-navigation-fragment-ktx-2.7.6-29 C:\Users\MHC\.gradle\caches\transforms-3\6e19bee45351ee2c4ea7274a60b322f6\transformed\navigation-fragment-ktx-2.7.6\res
+com.example.rssreader.app-emoji2-1.2.0-30 C:\Users\MHC\.gradle\caches\transforms-3\70da4e4e1388184bab94ea674e68fd8f\transformed\emoji2-1.2.0\res
+com.example.rssreader.app-profileinstaller-1.3.0-31 C:\Users\MHC\.gradle\caches\transforms-3\711a527c07c5d7f146ab93115698532f\transformed\profileinstaller-1.3.0\res
+com.example.rssreader.app-viewpager2-1.1.0-beta02-32 C:\Users\MHC\.gradle\caches\transforms-3\717d2028e307a988c8c42e33e7317956\transformed\viewpager2-1.1.0-beta02\res
+com.example.rssreader.app-recyclerview-1.3.2-33 C:\Users\MHC\.gradle\caches\transforms-3\73e8d11eefdab02037382e827e09b7dc\transformed\recyclerview-1.3.2\res
+com.example.rssreader.app-navigation-common-2.7.6-34 C:\Users\MHC\.gradle\caches\transforms-3\79d2cf1c4dfd72cab41f74519ca9f08e\transformed\navigation-common-2.7.6\res
+com.example.rssreader.app-lifecycle-livedata-ktx-2.7.0-35 C:\Users\MHC\.gradle\caches\transforms-3\7e0d1575f1044c6e0b915eace251405b\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.example.rssreader.app-window-1.0.0-36 C:\Users\MHC\.gradle\caches\transforms-3\8db6ed26f395c1f8973398108f107018\transformed\window-1.0.0\res
+com.example.rssreader.app-cardview-1.0.0-37 C:\Users\MHC\.gradle\caches\transforms-3\a2d39ed21832222316a11332697b24ff\transformed\cardview-1.0.0\res
+com.example.rssreader.app-core-ktx-1.12.0-38 C:\Users\MHC\.gradle\caches\transforms-3\acdb17279b5f376ade4cda4554d3f1a6\transformed\core-ktx-1.12.0\res
+com.example.rssreader.app-lifecycle-process-2.7.0-39 C:\Users\MHC\.gradle\caches\transforms-3\b5aa617bebe5bc4c2ae6066dd8ccfdbb\transformed\lifecycle-process-2.7.0\res
+com.example.rssreader.app-lifecycle-viewmodel-ktx-2.7.0-40 C:\Users\MHC\.gradle\caches\transforms-3\bb15a68eaa27a702c74c411b29cd3dab\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.example.rssreader.app-room-runtime-2.6.1-41 C:\Users\MHC\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\res
+com.example.rssreader.app-navigation-runtime-ktx-2.7.6-42 C:\Users\MHC\.gradle\caches\transforms-3\c509141ace90c6cd6bd76642cfe2cf8f\transformed\navigation-runtime-ktx-2.7.6\res
+com.example.rssreader.app-material-1.11.0-43 C:\Users\MHC\.gradle\caches\transforms-3\cac83076d76b42ce7a57dce6976e60b0\transformed\material-1.11.0\res
+com.example.rssreader.app-activity-ktx-1.8.0-44 C:\Users\MHC\.gradle\caches\transforms-3\cba6acaf7a3cd13eba516ef67babd9ca\transformed\activity-ktx-1.8.0\res
+com.example.rssreader.app-lifecycle-livedata-core-ktx-2.7.0-45 C:\Users\MHC\.gradle\caches\transforms-3\d64b0c791d6e535a5ddaa802b13ee659\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.example.rssreader.app-navigation-fragment-2.7.6-46 C:\Users\MHC\.gradle\caches\transforms-3\d8fa49828a40ef5f97c54b9f665ac401\transformed\navigation-fragment-2.7.6\res
+com.example.rssreader.app-lifecycle-livedata-2.7.0-47 C:\Users\MHC\.gradle\caches\transforms-3\d967a84d41ba3aa022a0892df2e835c1\transformed\lifecycle-livedata-2.7.0\res
+com.example.rssreader.app-savedstate-ktx-1.2.1-48 C:\Users\MHC\.gradle\caches\transforms-3\e212d6daf7437ae4cee342febb5553a2\transformed\savedstate-ktx-1.2.1\res
+com.example.rssreader.app-startup-runtime-1.1.1-49 C:\Users\MHC\.gradle\caches\transforms-3\f8cb9787eceb83514347ac70f11d88ce\transformed\startup-runtime-1.1.1\res
+com.example.rssreader.app-activity-1.8.0-50 C:\Users\MHC\.gradle\caches\transforms-3\fe6c3a834fdbd6400ed0103814f1ceda\transformed\activity-1.8.0\res
+com.example.rssreader.app-pngs-51 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build\generated\res\pngs\release
+com.example.rssreader.app-resValues-52 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build\generated\res\resValues\release
+com.example.rssreader.app-packageReleaseResources-53 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.rssreader.app-packageReleaseResources-54 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.rssreader.app-merged_res-55 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\build\intermediates\merged_res\release
+com.example.rssreader.app-main-56 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\main\res
+com.example.rssreader.app-release-57 C:\Users\MHC\Desktop\IT18.N3 GG\RSSReader\app\src\release\res
